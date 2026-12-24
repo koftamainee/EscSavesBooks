@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "dev.koftamianee.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"BookEditScreenInvoker",
+		"BookEditScreenMixin",
+		"BookSignScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

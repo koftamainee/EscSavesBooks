@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "escsaves",
+	"version": "${version}",
+	"name": "Esc Saves Books",
+	"description": "Pressing Esc while editing a Book and Quill saves your changes, just like clicking Done.",
+	"authors": [
+		"koftamianee"
+	],
+	"license": "MIT",
+	"icon": "assets/escsaves/icon.png",
+	"environment": "client",
+	"mixins": [
+		{
+			"config": "escsaves.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25"
+	}
+}
